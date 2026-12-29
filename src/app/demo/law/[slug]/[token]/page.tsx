@@ -2,6 +2,7 @@ import { headers } from "next/headers";
 import { notFound } from "next/navigation";
 import { after } from "next/server";
 
+import { lawDemoFontClassNames, lawDemoFontFamily } from "@/app/demo/law/fonts";
 import { LawDemo } from "@/components/law-demo/LawDemo";
 import {
   allLawDemoFirms,
@@ -61,5 +62,15 @@ export default async function LawDemoPage({ params, searchParams }: Params) {
     });
   });
 
-  return <LawDemo firm={firm} />;
+  return (
+    <LawDemo
+      firm={firm}
+      headingFamily={lawDemoFontFamily(firm.theme.headingFont)}
+      bodyFamily={lawDemoFontFamily(firm.theme.bodyFont)}
+      fontClassName={lawDemoFontClassNames(
+        firm.theme.headingFont,
+        firm.theme.bodyFont,
+      )}
+    />
+  );
 }

@@ -2,51 +2,45 @@
 
 import { useState } from "react";
 
-import { contrastRatio } from "@/lib/law-demo/color";
-
 export function FirmLogo({
   name,
   logoPath,
-  lightOnTransparent,
-  brand,
-  brandText,
+  plate,
+  wordmarkColor,
 }: {
   name: string;
   logoPath: string | null;
-  lightOnTransparent: boolean;
-  brand: string;
-  brandText: string;
+  plate: string;
+  wordmarkColor: string;
 }) {
   const [failed, setFailed] = useState(!logoPath);
 
   if (failed || !logoPath) {
     return (
       <span
-        className="text-lg font-semibold tracking-tight sm:text-xl"
-        style={{ color: brandText }}
+        className="text-xl font-semibold tracking-tight sm:text-2xl"
+        style={{ color: wordmarkColor }}
       >
         {name}
       </span>
     );
   }
 
+  const plated = plate !== "transparent";
+
   return (
     <span
-      className="inline-flex max-w-[16rem] items-center rounded-md px-2 py-1"
+      className="inline-flex max-w-[18rem] items-center px-2 py-1"
       style={{
-        background: lightOnTransparent
-          ? contrastRatio(brand, "#FFFFFF") >= 3
-            ? brand
-            : "#111111"
-          : "#ffffff",
+        background: plated ? plate : "transparent",
+        borderRadius: 6,
       }}
     >
-      {/* Local copy of the firm mark. A missing file falls back to the wordmark. */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={logoPath}
         alt={`${name} logo`}
-        className="h-10 w-auto max-w-full object-contain sm:h-12"
+        className="h-11 w-auto max-w-full object-contain sm:h-12"
         onError={() => setFailed(true)}
       />
     </span>

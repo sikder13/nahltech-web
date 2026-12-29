@@ -21,6 +21,10 @@ describe("law demo firms", () => {
     expect(flint?.demo_url).toBe(
       "https://nahltech.com/demo/law/flint-cooper/4k99reb93hxH",
     );
+    expect(flint?.theme.headingFont).toBe("Oswald");
+    expect(firms.every((firm) => firm.theme.primary.startsWith("#"))).toBe(
+      true,
+    );
   });
 
   it("serves a firm only when the slug and token both match", () => {

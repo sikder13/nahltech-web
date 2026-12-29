@@ -26,6 +26,7 @@ export type LawDemoClientView = {
   stages: LawDemoStage[];
   messages: LawDemoMessage[];
   auto_checkin_note: string;
+  greeting: string;
 };
 
 export type LawDemoFirmView = {
@@ -50,6 +51,25 @@ export type LawDemoFirmView = {
     auto_reply: string;
     intake_summary: string;
   }[];
+  stats: {
+    updates_sent_this_week: number;
+    avg_reply_minutes: number;
+    waiting_approval: number;
+    quiet_clients: number;
+  };
+};
+
+export type LawDemoTheme = {
+  primary: string;
+  secondary: string;
+  accent: string;
+  headingFont: string;
+  bodyFont: string;
+  buttonShape: "rounded" | "square";
+  header: "light" | "dark";
+  feel: "serious" | "friendly" | "bold";
+  voice: string;
+  extractNote: string | null;
 };
 
 export type LawDemoFirm = {
@@ -69,6 +89,7 @@ export type LawDemoFirm = {
   client_view: LawDemoClientView;
   firm_view: LawDemoFirmView;
   access_token: string;
+  theme: LawDemoTheme;
 };
 
 const TOKEN_PATTERN = /^[A-Za-z0-9_-]{10,32}$/;
@@ -98,6 +119,8 @@ function isFirm(value: unknown): value is LawDemoFirm {
     firm.firm_view !== null &&
     typeof firm.access_token === "string" &&
     TOKEN_PATTERN.test(firm.access_token) &&
+    typeof firm.theme === "object" &&
+    firm.theme !== null &&
     !("email" in firm) &&
     !("contact_name" in firm)
   );
