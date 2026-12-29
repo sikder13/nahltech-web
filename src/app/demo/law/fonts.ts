@@ -1,152 +1,166 @@
-import {
-  Bebas_Neue,
-  Cinzel,
-  Cormorant_Garamond,
-  DM_Serif_Display,
-  Lato,
-  Libre_Baskerville,
-  Libre_Caslon_Text,
-  Libre_Franklin,
-  Montserrat,
-  Open_Sans,
-  Oswald,
-  Playfair_Display,
-  Poppins,
-  PT_Sans,
-  PT_Serif,
-  Raleway,
-  Roboto,
-  Rubik,
-  Source_Sans_3,
-  Source_Serif_4,
-  Work_Sans,
-} from "next/font/google";
+import localFont from "next/font/local";
 
-const oswald = Oswald({
-  subsets: ["latin"],
+const oswald = localFont({
+  src: [
+    { path: "./font-files/oswald-500.woff2", weight: "500" },
+    { path: "./font-files/oswald-600.woff2", weight: "600" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["500", "600"],
 });
-const workSans = Work_Sans({
-  subsets: ["latin"],
+const workSans = localFont({
+  src: [
+    { path: "./font-files/work-sans-400.woff2", weight: "400" },
+    { path: "./font-files/work-sans-600.woff2", weight: "600" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["400", "600"],
 });
-const libreCaslon = Libre_Caslon_Text({
-  subsets: ["latin"],
+const libreCaslon = localFont({
+  src: [
+    { path: "./font-files/libre-caslon-text-400.woff2", weight: "400" },
+    { path: "./font-files/libre-caslon-text-700.woff2", weight: "700" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["400", "700"],
 });
-const sourceSans = Source_Sans_3({
-  subsets: ["latin"],
+const sourceSans = localFont({
+  src: [
+    { path: "./font-files/source-sans-3-400.woff2", weight: "400" },
+    { path: "./font-files/source-sans-3-600.woff2", weight: "600" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["400", "600"],
 });
-const openSans = Open_Sans({
-  subsets: ["latin"],
+const openSans = localFont({
+  src: [
+    { path: "./font-files/open-sans-400.woff2", weight: "400" },
+    { path: "./font-files/open-sans-600.woff2", weight: "600" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["400", "600"],
 });
-const playfair = Playfair_Display({
-  subsets: ["latin"],
+const playfair = localFont({
+  src: [
+    { path: "./font-files/playfair-display-500.woff2", weight: "500" },
+    { path: "./font-files/playfair-display-600.woff2", weight: "600" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["500", "600"],
 });
-const poppins = Poppins({
-  subsets: ["latin"],
+const poppins = localFont({
+  src: [
+    { path: "./font-files/poppins-400.woff2", weight: "400" },
+    { path: "./font-files/poppins-600.woff2", weight: "600" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["400", "600"],
 });
-const roboto = Roboto({
-  subsets: ["latin"],
+const roboto = localFont({
+  src: [
+    { path: "./font-files/roboto-400.woff2", weight: "400" },
+    { path: "./font-files/roboto-700.woff2", weight: "700" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["400", "700"],
 });
-const montserrat = Montserrat({
-  subsets: ["latin"],
+const montserrat = localFont({
+  src: [
+    { path: "./font-files/montserrat-400.woff2", weight: "400" },
+    { path: "./font-files/montserrat-600.woff2", weight: "600" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["400", "600"],
 });
-const raleway = Raleway({
-  subsets: ["latin"],
+const raleway = localFont({
+  src: [
+    { path: "./font-files/raleway-400.woff2", weight: "400" },
+    { path: "./font-files/raleway-600.woff2", weight: "600" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["400", "600"],
 });
-const ptSans = PT_Sans({
-  subsets: ["latin"],
+const ptSans = localFont({
+  src: [
+    { path: "./font-files/pt-sans-400.woff2", weight: "400" },
+    { path: "./font-files/pt-sans-700.woff2", weight: "700" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["400", "700"],
 });
-const ptSerif = PT_Serif({
-  subsets: ["latin"],
+const ptSerif = localFont({
+  src: [
+    { path: "./font-files/pt-serif-400.woff2", weight: "400" },
+    { path: "./font-files/pt-serif-700.woff2", weight: "700" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["400", "700"],
 });
-const cormorant = Cormorant_Garamond({
-  subsets: ["latin"],
+const cormorant = localFont({
+  src: [
+    { path: "./font-files/cormorant-garamond-500.woff2", weight: "500" },
+    { path: "./font-files/cormorant-garamond-600.woff2", weight: "600" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["500", "600"],
 });
-const libreFranklin = Libre_Franklin({
-  subsets: ["latin"],
+const libreFranklin = localFont({
+  src: [
+    { path: "./font-files/libre-franklin-400.woff2", weight: "400" },
+    { path: "./font-files/libre-franklin-600.woff2", weight: "600" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["400", "600"],
 });
-const dmSerif = DM_Serif_Display({
-  subsets: ["latin"],
+const dmSerif = localFont({
+  src: [{ path: "./font-files/dm-serif-display-400.woff2", weight: "400" }],
   display: "swap",
   preload: false,
-  weight: ["400"],
 });
-const lato = Lato({
-  subsets: ["latin"],
+const lato = localFont({
+  src: [
+    { path: "./font-files/lato-400.woff2", weight: "400" },
+    { path: "./font-files/lato-700.woff2", weight: "700" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["400", "700"],
 });
-const bebas = Bebas_Neue({
-  subsets: ["latin"],
+const bebas = localFont({
+  src: [{ path: "./font-files/bebas-neue-400.woff2", weight: "400" }],
   display: "swap",
   preload: false,
-  weight: ["400"],
 });
-const rubik = Rubik({
-  subsets: ["latin"],
+const rubik = localFont({
+  src: [
+    { path: "./font-files/rubik-400.woff2", weight: "400" },
+    { path: "./font-files/rubik-600.woff2", weight: "600" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["400", "600"],
 });
-const cinzel = Cinzel({
-  subsets: ["latin"],
+const cinzel = localFont({
+  src: [
+    { path: "./font-files/cinzel-500.woff2", weight: "500" },
+    { path: "./font-files/cinzel-600.woff2", weight: "600" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["500", "600"],
 });
-const libreBaskerville = Libre_Baskerville({
-  subsets: ["latin"],
+const libreBaskerville = localFont({
+  src: [
+    { path: "./font-files/libre-baskerville-400.woff2", weight: "400" },
+    { path: "./font-files/libre-baskerville-700.woff2", weight: "700" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["400", "700"],
 });
-const sourceSerif = Source_Serif_4({
-  subsets: ["latin"],
+const sourceSerif = localFont({
+  src: [
+    { path: "./font-files/source-serif-4-500.woff2", weight: "500" },
+    { path: "./font-files/source-serif-4-600.woff2", weight: "600" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["500", "600"],
 });
 
 const FONTS: Record<
