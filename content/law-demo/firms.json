@@ -1,0 +1,3412 @@
+[
+  {
+    "slug": "flint-cooper",
+    "firm_name": "Flint Cooper",
+    "city": "Edwardsville",
+    "state": "IL",
+    "website": "https://www.flintcooper.com/",
+    "logo_url": "https://www.flintcooper.com/wp-content/uploads/2024/04/FlintCooperLogo4.25.24.svg",
+    "logo_light_on_transparent": false,
+    "brand_color": "#9C1B31",
+    "practice_focus": "Car accidents and wrongful death",
+    "demo_url": "https://nahltech.com/demo/law/flint-cooper/4k99reb93hxH",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Flint Cooper. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Alex M.",
+      "case_type": "Car accident",
+      "current_stage": 3,
+      "total_stages": 7,
+      "stage_label": "Stage 3 of 7: Records and bills",
+      "status_message": "We requested your records and bills from 2 providers and are waiting on both.",
+      "next_step": "Receive records from 2 providers",
+      "eta": "about 2 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to records and bills."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. We requested your records and bills from 2 providers and are waiting on both. We expect the next step in about 2 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, you will get a short check-in every 2 to 3 weeks.",
+      "greeting": "Alex, here is the current status of your case."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Jordan P.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Sam R.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Taylor B.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Casey L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Morgan D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Sam R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Car accident",
+          "auto_reply": "Thank you for contacting Flint Cooper. We received your message and a member of our team will call you on the next business day. If this is an emergency, call 911.",
+          "intake_summary": "New car accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "4k99reb93hxH",
+    "logo_path": "/demo/law/logos/flint-cooper.svg",
+    "theme": {
+      "primary": "#9C1B31",
+      "secondary": "#2B2B2B",
+      "accent": "#9C1B31",
+      "headingFont": "Oswald",
+      "bodyFont": "Source Sans 3",
+      "buttonShape": "square",
+      "header": "light",
+      "feel": "serious",
+      "voice": "direct",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "crannell-law-group",
+    "firm_name": "The Crannell Law Group",
+    "city": "Naperville",
+    "state": "IL",
+    "website": "https://www.illinois-injury-law.com/",
+    "logo_url": "https://www.illinois-injury-law.com/wp-content/uploads/sites/1304158/2025/06/logo-crannell500.png",
+    "logo_light_on_transparent": false,
+    "brand_color": "#0E2A47",
+    "practice_focus": "Car, truck and motorcycle accidents, wrongful death, premises liability",
+    "demo_url": "https://nahltech.com/demo/law/crannell-law-group/uYaZt2cCxrZb",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for The Crannell Law Group. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Jordan M.",
+      "case_type": "Car accident",
+      "current_stage": 4,
+      "total_stages": 7,
+      "stage_label": "Stage 4 of 7: Demand",
+      "status_message": "Your records are complete. We are preparing the demand to the insurance company.",
+      "next_step": "Send the demand to the insurer",
+      "eta": "about 1 to 2 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to demand."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. Your records are complete. We are preparing the demand to the insurance company. We expect the next step in about 1 to 2 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, we will still write. You will get a short check-in every 2 to 3 weeks.",
+      "greeting": "Hi Jordan. You should not have to chase us for news. Here is where your case stands today."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Sam P.",
+          "case_type": "Truck accident",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Taylor R.",
+          "case_type": "Slip and fall",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Casey B.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Morgan L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Riley D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Taylor R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Car accident",
+          "auto_reply": "Thanks for writing The Crannell Law Group. We got your message and someone from our office will call you. If this is urgent, please call us.",
+          "intake_summary": "New car accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "uYaZt2cCxrZb",
+    "logo_path": "/demo/law/logos/crannell-law-group.png",
+    "theme": {
+      "primary": "#0E2A47",
+      "secondary": "#1F4E79",
+      "accent": "#C4A35A",
+      "headingFont": "Playfair Display",
+      "bodyFont": "Source Sans 3",
+      "buttonShape": "rounded",
+      "header": "light",
+      "feel": "serious",
+      "voice": "warm-fight",
+      "extractNote": "Homepage returned 403 to the script; theme uses brand_color and public page copy."
+    }
+  },
+  {
+    "slug": "leonardo-morales-law",
+    "firm_name": "The Law Office of Leonardo Morales",
+    "city": "Chicago",
+    "state": "IL",
+    "website": "https://www.leonardomoraleslaw.com/",
+    "logo_url": "https://www.leonardomoraleslaw.com/wp-content/themes/morales/images/logo.png",
+    "logo_light_on_transparent": false,
+    "brand_color": "#C80117",
+    "practice_focus": "Car accidents, work injuries, medical malpractice, premises liability",
+    "demo_url": "https://nahltech.com/demo/law/leonardo-morales-law/ciMlEfTExEf5",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for The Law Office of Leonardo Morales. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Sam M.",
+      "case_type": "Workers' compensation",
+      "current_stage": 2,
+      "total_stages": 7,
+      "stage_label": "Stage 2 of 7: Treatment",
+      "status_message": "Your case is in treatment. Nothing is needed from you right now.",
+      "next_step": "Finish or stabilize treatment",
+      "eta": "about 4 to 6 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to treatment."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. Your case is in treatment. Nothing is needed from you right now. We expect the next step in about 4 to 6 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, you will get a short check-in every 2 to 3 weeks.",
+      "greeting": "Hello Sam. Here is where your case stands."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Taylor P.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Casey R.",
+          "case_type": "Slip and fall",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Morgan B.",
+          "case_type": "Workers' compensation",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Riley L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Jamie D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Casey R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Workers' compensation",
+          "auto_reply": "Thanks for contacting The Law Office of Leonardo Morales. We received your message and a member of our team will call you shortly. If this is urgent, please call our office.",
+          "intake_summary": "New workers' compensation inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "ciMlEfTExEf5",
+    "logo_path": "/demo/law/logos/leonardo-morales-law.png",
+    "theme": {
+      "primary": "#C80117",
+      "secondary": "#32373C",
+      "accent": "#C80117",
+      "headingFont": "Work Sans",
+      "bodyFont": "Work Sans",
+      "buttonShape": "rounded",
+      "header": "light",
+      "feel": "serious",
+      "voice": "plain",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "marienfeld-law",
+    "firm_name": "Marienfeld Law",
+    "city": "Jackson",
+    "state": "MI",
+    "website": "https://www.marienfeldlaw.com/",
+    "logo_url": "https://static.wixstatic.com/media/6b881a_f43d9ea0ab3e453abb26ef0c44d25b9f~mv2.png",
+    "logo_light_on_transparent": false,
+    "brand_color": "#111111",
+    "practice_focus": "Car, truck and motorcycle accidents, wrongful death, premises liability",
+    "demo_url": "https://nahltech.com/demo/law/marienfeld-law/27jvRlffR40h",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Marienfeld Law. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Taylor M.",
+      "case_type": "Car accident",
+      "current_stage": 5,
+      "total_stages": 7,
+      "stage_label": "Stage 5 of 7: Negotiation",
+      "status_message": "We sent your demand and are waiting for the insurer's response.",
+      "next_step": "Receive the insurer's response",
+      "eta": "about 2 to 3 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to negotiation."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. We sent your demand and are waiting for the insurer's response. We expect the next step in about 2 to 3 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, you will get a short check-in every 2 to 3 weeks.",
+      "greeting": "Hello Taylor. Here is where your case stands."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Casey P.",
+          "case_type": "Motorcycle accident",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Morgan R.",
+          "case_type": "Dog bite",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Riley B.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Jamie L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Drew D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Morgan R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Car accident",
+          "auto_reply": "Thanks for contacting Marienfeld Law. We received your message and a member of our team will call you shortly. If this is urgent, please call our office.",
+          "intake_summary": "New car accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "27jvRlffR40h",
+    "logo_path": "/demo/law/logos/marienfeld-law.png",
+    "theme": {
+      "primary": "#111111",
+      "secondary": "#3D4A3A",
+      "accent": "#C4A35A",
+      "headingFont": "Libre Caslon Text",
+      "bodyFont": "Source Sans 3",
+      "buttonShape": "rounded",
+      "header": "dark",
+      "feel": "serious",
+      "voice": "plain",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "krause-kinsman",
+    "firm_name": "Krause & Kinsman Law Firm",
+    "city": "Kansas City",
+    "state": "MO",
+    "website": "https://krauseandkinsman.com/",
+    "logo_url": "https://krausekinsman.wpenginepowered.com/wp-content/uploads/2026/04/Krause-Kinsman-Logo_horizontal-02.webp",
+    "logo_light_on_transparent": true,
+    "brand_color": "#0E2A47",
+    "practice_focus": "Personal injury",
+    "demo_url": "https://nahltech.com/demo/law/krause-kinsman/J47JrehwAyqM",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Krause & Kinsman Law Firm. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Casey M.",
+      "case_type": "Car accident",
+      "current_stage": 3,
+      "total_stages": 7,
+      "stage_label": "Stage 3 of 7: Records and bills",
+      "status_message": "We requested your records and bills from 2 providers and are waiting on both.",
+      "next_step": "Receive records from 2 providers",
+      "eta": "about 2 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to records and bills."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. We requested your records and bills from 2 providers and are waiting on both. We expect the next step in about 2 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, you will get a short check-in every 2 to 3 weeks.",
+      "greeting": "Casey, here is the current status of your case."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Morgan P.",
+          "case_type": "Slip and fall",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Riley R.",
+          "case_type": "Truck accident",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Jamie B.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Drew L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Avery D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Riley R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Car accident",
+          "auto_reply": "Thank you for contacting Krause & Kinsman Law Firm. We received your message and a member of our team will call you on the next business day. If this is an emergency, call 911.",
+          "intake_summary": "New car accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "J47JrehwAyqM",
+    "logo_path": "/demo/law/logos/krause-kinsman.webp",
+    "theme": {
+      "primary": "#19202B",
+      "secondary": "#38464D",
+      "accent": "#C4B07A",
+      "headingFont": "Playfair Display",
+      "bodyFont": "Open Sans",
+      "buttonShape": "rounded",
+      "header": "dark",
+      "feel": "serious",
+      "voice": "formal",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "warren-law-firm",
+    "firm_name": "Warren Law Firm",
+    "city": "Chillicothe",
+    "state": "OH",
+    "website": "https://www.buckeyelegal.com/",
+    "logo_url": "https://www.buckeyelegal.com/wp-content/uploads/2025/10/warren_logo_11.png",
+    "logo_light_on_transparent": false,
+    "brand_color": "#6EC1E4",
+    "practice_focus": "Car, truck and motorcycle accidents, wrongful death, medical malpractice",
+    "demo_url": "https://nahltech.com/demo/law/warren-law-firm/rvzA3whx20NL",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Warren Law Firm. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Morgan M.",
+      "case_type": "Car accident",
+      "current_stage": 4,
+      "total_stages": 7,
+      "stage_label": "Stage 4 of 7: Demand",
+      "status_message": "Your records are complete. We are preparing the demand to the insurance company.",
+      "next_step": "Send the demand to the insurer",
+      "eta": "about 1 to 2 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to demand."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. Your records are complete. We are preparing the demand to the insurance company. We expect the next step in about 1 to 2 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, you will get a short check-in every 2 to 3 weeks.",
+      "greeting": "Hello Morgan. Here is where your case stands."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Riley P.",
+          "case_type": "Truck accident",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Jamie R.",
+          "case_type": "Medical malpractice",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Drew B.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Avery L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Alex D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Jamie R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Car accident",
+          "auto_reply": "Thanks for contacting Warren Law Firm. We received your message and a member of our team will call you shortly. If this is urgent, please call our office.",
+          "intake_summary": "New car accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "rvzA3whx20NL",
+    "logo_path": "/demo/law/logos/warren-law-firm.png",
+    "theme": {
+      "primary": "#1C3D5A",
+      "secondary": "#6EC1E4",
+      "accent": "#1C58F6",
+      "headingFont": "Playfair Display",
+      "bodyFont": "Poppins",
+      "buttonShape": "rounded",
+      "header": "light",
+      "feel": "friendly",
+      "voice": "plain",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "page-law",
+    "firm_name": "Page Law",
+    "city": "St. Louis",
+    "state": "MO",
+    "website": "https://www.pagelaw.com/",
+    "logo_url": "https://www.pagelaw.com/wp-content/uploads/2025/01/Page-Law-Social-Share-Logo.jpg",
+    "logo_light_on_transparent": false,
+    "brand_color": "#066AAB",
+    "practice_focus": "Car, truck and motorcycle accidents, wrongful death, premises liability",
+    "demo_url": "https://nahltech.com/demo/law/page-law/Rbs9wOTeH5Mr",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Page Law. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Riley M.",
+      "case_type": "Car accident",
+      "current_stage": 2,
+      "total_stages": 7,
+      "stage_label": "Stage 2 of 7: Treatment",
+      "status_message": "Your case is in treatment. Nothing is needed from you right now.",
+      "next_step": "Finish or stabilize treatment",
+      "eta": "about 4 to 6 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to treatment."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. Your case is in treatment. Nothing is needed from you right now. We expect the next step in about 4 to 6 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, you will get a short check-in every 2 to 3 weeks.",
+      "greeting": "Hello Riley. Here is where your case stands."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Jamie P.",
+          "case_type": "Motorcycle accident",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Drew R.",
+          "case_type": "Slip and fall",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Avery B.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Alex L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Jordan D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Drew R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Car accident",
+          "auto_reply": "Thanks for contacting Page Law. We received your message and a member of our team will call you shortly. If this is urgent, please call our office.",
+          "intake_summary": "New car accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "Rbs9wOTeH5Mr",
+    "logo_path": "/demo/law/logos/page-law.png",
+    "theme": {
+      "primary": "#066AAB",
+      "secondary": "#32373C",
+      "accent": "#066AAB",
+      "headingFont": "Montserrat",
+      "bodyFont": "Montserrat",
+      "buttonShape": "rounded",
+      "header": "light",
+      "feel": "friendly",
+      "voice": "plain",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "dan-crane-law",
+    "firm_name": "Dan Crane Law, PC",
+    "city": "Birmingham",
+    "state": "AL",
+    "website": "https://www.craneinjurylaw.com/",
+    "logo_url": "https://www.craneinjurylaw.com/wp-content/uploads/2022/05/Logo-01.png",
+    "logo_light_on_transparent": false,
+    "brand_color": "#FF9900",
+    "practice_focus": "Car and truck accidents, wrongful death, medical malpractice, workers' comp",
+    "demo_url": "https://nahltech.com/demo/law/dan-crane-law/upSSX38ZDrOz",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Dan Crane Law, PC. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Jamie M.",
+      "case_type": "Car accident",
+      "current_stage": 5,
+      "total_stages": 7,
+      "stage_label": "Stage 5 of 7: Negotiation",
+      "status_message": "We sent your demand and are waiting for the insurer's response.",
+      "next_step": "Receive the insurer's response",
+      "eta": "about 2 to 3 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to negotiation."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. We sent your demand and are waiting for the insurer's response. We expect the next step in about 2 to 3 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, you will get a short check-in every 2 to 3 weeks.",
+      "greeting": "Hello Jamie. Here is where your case stands."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Drew P.",
+          "case_type": "Truck accident",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Avery R.",
+          "case_type": "Workers' compensation",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Alex B.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Jordan L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Sam D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Avery R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Car accident",
+          "auto_reply": "Thanks for contacting Dan Crane Law, PC. We received your message and a member of our team will call you shortly. If this is urgent, please call our office.",
+          "intake_summary": "New car accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "upSSX38ZDrOz",
+    "logo_path": "/demo/law/logos/dan-crane-law.png",
+    "theme": {
+      "primary": "#1B3A4B",
+      "secondary": "#FF9900",
+      "accent": "#FF9900",
+      "headingFont": "Montserrat",
+      "bodyFont": "Roboto",
+      "buttonShape": "rounded",
+      "header": "dark",
+      "feel": "bold",
+      "voice": "plain",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "vititoe-law-group",
+    "firm_name": "Vititoe Law Group",
+    "city": "Westlake Village",
+    "state": "CA",
+    "website": "https://vititoelawgroup.com/",
+    "logo_url": "https://vititoelawgroup.com/wp-content/uploads/2024/06/VLG-2024.png",
+    "logo_light_on_transparent": true,
+    "brand_color": "#8DB8FF",
+    "practice_focus": "Car and truck accidents, wrongful death, medical malpractice, premises liability",
+    "demo_url": "https://nahltech.com/demo/law/vititoe-law-group/y4M66VaPiyTW",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Vititoe Law Group. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Drew M.",
+      "case_type": "Truck accident",
+      "current_stage": 3,
+      "total_stages": 7,
+      "stage_label": "Stage 3 of 7: Records and bills",
+      "status_message": "We requested your records and bills from 2 providers and are waiting on both.",
+      "next_step": "Receive records from 2 providers",
+      "eta": "about 2 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to records and bills."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. We requested your records and bills from 2 providers and are waiting on both. We expect the next step in about 2 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, you will get a short check-in every 2 to 3 weeks.",
+      "greeting": "Hello Drew. Here is where your case stands."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Avery P.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Alex R.",
+          "case_type": "Slip and fall",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Jordan B.",
+          "case_type": "Truck accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Sam L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Taylor D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Alex R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Truck accident",
+          "auto_reply": "Thanks for contacting Vititoe Law Group. We received your message and a member of our team will call you shortly. If this is urgent, please call our office.",
+          "intake_summary": "New truck accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "y4M66VaPiyTW",
+    "logo_path": "/demo/law/logos/vititoe-law-group.png",
+    "theme": {
+      "primary": "#1E3A5F",
+      "secondary": "#1E9FE8",
+      "accent": "#1E9FE8",
+      "headingFont": "Playfair Display",
+      "bodyFont": "Roboto",
+      "buttonShape": "square",
+      "header": "light",
+      "feel": "serious",
+      "voice": "plain",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "wagstaff-law-firm",
+    "firm_name": "Wagstaff Law Firm",
+    "city": "Denver",
+    "state": "CO",
+    "website": "https://www.wagstafflawfirm.com/",
+    "logo_url": "https://cdn.lawlytics.com/law-media/uploads/2383/143595/original/Logo2.png?1620393147",
+    "logo_light_on_transparent": false,
+    "brand_color": "#4292F0",
+    "practice_focus": "Mass torts, product liability and catastrophic injury",
+    "demo_url": "https://nahltech.com/demo/law/wagstaff-law-firm/R5ELYeruzIVA",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Wagstaff Law Firm. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Avery M.",
+      "case_type": "Product liability claim",
+      "current_stage": 4,
+      "total_stages": 7,
+      "stage_label": "Stage 4 of 7: Demand",
+      "status_message": "Your records are complete. We are preparing the demand to the insurance company.",
+      "next_step": "Send the demand to the insurer",
+      "eta": "about 1 to 2 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to demand."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. Your records are complete. We are preparing the demand to the insurance company. We expect the next step in about 1 to 2 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, you will get a short check-in every 2 to 3 weeks.",
+      "greeting": "Hello Avery. Here is where your case stands."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Alex P.",
+          "case_type": "Product liability claim",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Jordan R.",
+          "case_type": "Product liability claim",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Sam B.",
+          "case_type": "Product liability claim",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Taylor L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Casey D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Jordan R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Product liability claim",
+          "auto_reply": "Thanks for contacting Wagstaff Law Firm. We received your message and a member of our team will call you shortly. If this is urgent, please call our office.",
+          "intake_summary": "New product liability claim inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "R5ELYeruzIVA",
+    "logo_path": "/demo/law/logos/wagstaff-law-firm.png",
+    "theme": {
+      "primary": "#1B3A5F",
+      "secondary": "#4292F0",
+      "accent": "#4292F0",
+      "headingFont": "Libre Baskerville",
+      "bodyFont": "Source Sans 3",
+      "buttonShape": "rounded",
+      "header": "light",
+      "feel": "serious",
+      "voice": "plain",
+      "extractNote": "Homepage is behind a bot check; theme uses brand_color and public page copy."
+    }
+  },
+  {
+    "slug": "mark-artall-law",
+    "firm_name": "Mark G. Artall, APLC",
+    "city": "Lafayette",
+    "state": "LA",
+    "website": "https://markartall.com/",
+    "logo_url": "https://markartall.com/wp-content/uploads/Mark-G-Artall-White-Logo.png",
+    "logo_light_on_transparent": true,
+    "brand_color": "#9ED2FC",
+    "practice_focus": "Car, truck and motorcycle accidents, wrongful death",
+    "demo_url": "https://nahltech.com/demo/law/mark-artall-law/8UD01TBojGYn",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Mark G. Artall, APLC. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Alex M.",
+      "case_type": "Car accident",
+      "current_stage": 2,
+      "total_stages": 7,
+      "stage_label": "Stage 2 of 7: Treatment",
+      "status_message": "Your case is in treatment. Nothing is needed from you right now.",
+      "next_step": "Finish or stabilize treatment",
+      "eta": "about 4 to 6 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to treatment."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. Your case is in treatment. Nothing is needed from you right now. We expect the next step in about 4 to 6 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, you will get a short check-in every 2 to 3 weeks.",
+      "greeting": "Hello Alex. Here is where your case stands."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Jordan P.",
+          "case_type": "Truck accident",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Sam R.",
+          "case_type": "Motorcycle accident",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Taylor B.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Casey L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Morgan D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Sam R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Car accident",
+          "auto_reply": "Thanks for contacting Mark G. Artall, APLC. We received your message and a member of our team will call you shortly. If this is urgent, please call our office.",
+          "intake_summary": "New car accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "8UD01TBojGYn",
+    "logo_path": "/demo/law/logos/mark-artall-law.png",
+    "theme": {
+      "primary": "#003865",
+      "secondary": "#004269",
+      "accent": "#9D1111",
+      "headingFont": "Raleway",
+      "bodyFont": "Raleway",
+      "buttonShape": "square",
+      "header": "dark",
+      "feel": "serious",
+      "voice": "plain",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "saiontz-kirk",
+    "firm_name": "Saiontz & Kirk",
+    "city": "Baltimore",
+    "state": "MD",
+    "website": "https://www.youhavealawyer.com/",
+    "logo_url": "https://www.youhavealawyer.com/wp-content/themes/yhal/assets/images/layout/saiontz-and-kirk-logo.svg",
+    "logo_light_on_transparent": false,
+    "brand_color": "#0E2A47",
+    "practice_focus": "Car and truck accidents, medical malpractice, mass tort and product liability",
+    "demo_url": "https://nahltech.com/demo/law/saiontz-kirk/6tUpuTHGBN33",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Saiontz & Kirk. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Jordan M.",
+      "case_type": "Car accident",
+      "current_stage": 5,
+      "total_stages": 7,
+      "stage_label": "Stage 5 of 7: Negotiation",
+      "status_message": "We sent your demand and are waiting for the insurer's response.",
+      "next_step": "Receive the insurer's response",
+      "eta": "about 2 to 3 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to negotiation."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. We sent your demand and are waiting for the insurer's response. We expect the next step in about 2 to 3 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, you will get a short check-in every 2 to 3 weeks.",
+      "greeting": "Hello Jordan. Here is where your case stands."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Sam P.",
+          "case_type": "Medical malpractice",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Taylor R.",
+          "case_type": "Product liability claim",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Casey B.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Morgan L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Riley D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Taylor R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Car accident",
+          "auto_reply": "Thanks for contacting Saiontz & Kirk. We received your message and a member of our team will call you shortly. If this is urgent, please call our office.",
+          "intake_summary": "New car accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "6tUpuTHGBN33",
+    "logo_path": "/demo/law/logos/saiontz-kirk.svg",
+    "theme": {
+      "primary": "#1E558B",
+      "secondary": "#1C80B7",
+      "accent": "#FECE24",
+      "headingFont": "PT Sans",
+      "bodyFont": "PT Sans",
+      "buttonShape": "rounded",
+      "header": "light",
+      "feel": "serious",
+      "voice": "plain",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "my-25-percent-lawyer",
+    "firm_name": "My 25% Lawyer",
+    "city": "Atlanta",
+    "state": "GA",
+    "website": "https://my25lawyer.com/",
+    "logo_url": "https://my25lawyer.com/wp-content/uploads/2020/10/Dimmock-logo-3.webp",
+    "logo_light_on_transparent": false,
+    "brand_color": "#428BCA",
+    "practice_focus": "Car, truck and motorcycle accidents, medical malpractice, premises liability",
+    "demo_url": "https://nahltech.com/demo/law/my-25-percent-lawyer/S2NFIW7b8ftJ",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for My 25% Lawyer. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Sam M.",
+      "case_type": "Car accident",
+      "current_stage": 3,
+      "total_stages": 7,
+      "stage_label": "Stage 3 of 7: Records and bills",
+      "status_message": "We requested your records and bills from 2 providers and are waiting on both.",
+      "next_step": "Receive records from 2 providers",
+      "eta": "about 2 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to records and bills."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. We requested your records and bills from 2 providers and are waiting on both. We expect the next step in about 2 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, we will send you a short check-in every 2 to 3 weeks so you are not left guessing.",
+      "greeting": "Hi Sam. Here is where your case stands today."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Taylor P.",
+          "case_type": "Slip and fall",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Casey R.",
+          "case_type": "Truck accident",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Morgan B.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Riley L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Jamie D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Casey R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Car accident",
+          "auto_reply": "Thanks for writing My 25% Lawyer. We got your message and someone from our office will call you shortly. If this is urgent, please call us.",
+          "intake_summary": "New car accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "S2NFIW7b8ftJ",
+    "logo_path": "/demo/law/logos/my-25-percent-lawyer.webp",
+    "theme": {
+      "primary": "#428BCA",
+      "secondary": "#006310",
+      "accent": "#00C400",
+      "headingFont": "Poppins",
+      "bodyFont": "Montserrat",
+      "buttonShape": "rounded",
+      "header": "light",
+      "feel": "bold",
+      "voice": "warm",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "marcari-russotto-spencer-balaban",
+    "firm_name": "Marcari, Russotto, Spencer & Balaban",
+    "city": "Jacksonville",
+    "state": "NC",
+    "website": "https://www.donmarcari.com/",
+    "logo_url": "https://www.donmarcari.com/wp-content/themes/yootheme/cache/3a/Marcari-Logo-No-PC-No-PI_9782-copy-3ae601ad.png",
+    "logo_light_on_transparent": false,
+    "brand_color": "#8D0000",
+    "practice_focus": "Car, truck and motorcycle accidents, medical malpractice, nursing home abuse",
+    "demo_url": "https://nahltech.com/demo/law/marcari-russotto-spencer-balaban/JHVlpU1tOGJy",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Marcari, Russotto, Spencer & Balaban. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Taylor M.",
+      "case_type": "Motorcycle accident",
+      "current_stage": 4,
+      "total_stages": 7,
+      "stage_label": "Stage 4 of 7: Demand",
+      "status_message": "Your records are complete. We are preparing the demand to the insurance company.",
+      "next_step": "Send the demand to the insurer",
+      "eta": "about 1 to 2 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to demand."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. Your records are complete. We are preparing the demand to the insurance company. We expect the next step in about 1 to 2 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, we will still write. You will get a short check-in every 2 to 3 weeks.",
+      "greeting": "Hi Taylor. You should not have to chase us for news. Here is where your case stands today."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Casey P.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Morgan R.",
+          "case_type": "Nursing home neglect",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Riley B.",
+          "case_type": "Motorcycle accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Jamie L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Drew D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Morgan R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Motorcycle accident",
+          "auto_reply": "Thanks for writing Marcari, Russotto, Spencer & Balaban. We got your message and someone from our office will call you. If this is urgent, please call us.",
+          "intake_summary": "New motorcycle accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "JHVlpU1tOGJy",
+    "logo_path": "/demo/law/logos/marcari-russotto-spencer-balaban.png",
+    "theme": {
+      "primary": "#8D0000",
+      "secondary": "#112337",
+      "accent": "#C92E29",
+      "headingFont": "Source Serif 4",
+      "bodyFont": "Source Sans 3",
+      "buttonShape": "rounded",
+      "header": "light",
+      "feel": "serious",
+      "voice": "warm-fight",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "veridian-legal",
+    "firm_name": "Veridian Legal",
+    "city": "New York",
+    "state": "NY",
+    "website": "https://www.veridianlegal.com/",
+    "logo_url": "https://images.squarespace-cdn.com/content/v1/67ac0ba3569ed1656cdc8474/86ec2c18-7a5e-48f3-8c1c-283c56bfce49/VL-5+Cropped.png?format=1500w",
+    "logo_light_on_transparent": true,
+    "brand_color": "#D9C9B6",
+    "practice_focus": "Car accidents, slip and fall, pedestrian accidents, victims' rights",
+    "demo_url": "https://nahltech.com/demo/law/veridian-legal/jyDUuzOj6wOh",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Veridian Legal. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Casey M.",
+      "case_type": "Slip and fall",
+      "current_stage": 2,
+      "total_stages": 7,
+      "stage_label": "Stage 2 of 7: Treatment",
+      "status_message": "Your case is in treatment. Nothing is needed from you right now.",
+      "next_step": "Finish or stabilize treatment",
+      "eta": "about 4 to 6 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to treatment."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. Your case is in treatment. Nothing is needed from you right now. We expect the next step in about 4 to 6 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, you will get a short check-in every 2 to 3 weeks.",
+      "greeting": "Casey, here is the current status of your case."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Morgan P.",
+          "case_type": "Pedestrian accident",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Riley R.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Jamie B.",
+          "case_type": "Slip and fall",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Drew L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Avery D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Riley R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Slip and fall",
+          "auto_reply": "Thank you for contacting Veridian Legal. We received your message and a member of our team will call you on the next business day. If this is an emergency, call 911.",
+          "intake_summary": "New slip and fall inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "jyDUuzOj6wOh",
+    "logo_path": "/demo/law/logos/veridian-legal.png",
+    "theme": {
+      "primary": "#2B3A30",
+      "secondary": "#3E4B42",
+      "accent": "#8A7355",
+      "headingFont": "Cormorant Garamond",
+      "bodyFont": "Libre Franklin",
+      "buttonShape": "square",
+      "header": "light",
+      "feel": "serious",
+      "voice": "formal",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "simon-and-simon",
+    "firm_name": "Simon & Simon, PC",
+    "city": "Philadelphia",
+    "state": "PA",
+    "website": "https://www.gosimon.com/",
+    "logo_url": "https://cdn-ildmapp.nitrocdn.com/XsQIkXtesRzSbCBVpLrvQGLIYkOIOxoW/assets/images/optimized/rev-b1893e1/www.gosimon.com/wp-content/themes/simon-simon/assets/app/svg/Simon-and-Simon-weblogo1.svg",
+    "logo_light_on_transparent": false,
+    "brand_color": "#0E2A47",
+    "practice_focus": "Car accidents, medical malpractice, premises liability, workers' comp, product liability",
+    "demo_url": "https://nahltech.com/demo/law/simon-and-simon/ewRj5qTvgfcu",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Simon & Simon, PC. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Morgan M.",
+      "case_type": "Car accident",
+      "current_stage": 5,
+      "total_stages": 7,
+      "stage_label": "Stage 5 of 7: Negotiation",
+      "status_message": "We sent your demand and are waiting for the insurer's response.",
+      "next_step": "Receive the insurer's response",
+      "eta": "about 2 to 3 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to negotiation."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. We sent your demand and are waiting for the insurer's response. We expect the next step in about 2 to 3 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, you will get a short check-in every 2 to 3 weeks.",
+      "greeting": "Hello Morgan. Here is where your case stands."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Riley P.",
+          "case_type": "Slip and fall",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Jamie R.",
+          "case_type": "Workers' compensation",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Drew B.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Avery L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Alex D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Jamie R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Car accident",
+          "auto_reply": "Thanks for contacting Simon & Simon, PC. We received your message and a member of our team will call you shortly. If this is urgent, please call our office.",
+          "intake_summary": "New car accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "ewRj5qTvgfcu",
+    "logo_path": "/demo/law/logos/simon-and-simon.svg",
+    "theme": {
+      "primary": "#023784",
+      "secondary": "#333333",
+      "accent": "#FF6900",
+      "headingFont": "DM Serif Display",
+      "bodyFont": "Source Sans 3",
+      "buttonShape": "square",
+      "header": "light",
+      "feel": "serious",
+      "voice": "plain",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "pcva-law",
+    "firm_name": "Pfau Cochran Vertetis Amala (PCVA Law)",
+    "city": "Seattle",
+    "state": "WA",
+    "website": "https://pcva.law/",
+    "logo_url": "https://cdn-ildgjcb.nitrocdn.com/XbeMwUcmSeYwCZqMERfizeMcXKnIzABj/assets/images/optimized/rev-c8eb7e1/pcva.law/wp-content/uploads/logo_header_pcva.png",
+    "logo_light_on_transparent": true,
+    "brand_color": "#E2A91C",
+    "practice_focus": "Personal injury trial work: trucking and auto accidents, medical malpractice, product liability",
+    "demo_url": "https://nahltech.com/demo/law/pcva-law/RJB7sGZjQUit",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Pfau Cochran Vertetis Amala (PCVA Law). The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Riley M.",
+      "case_type": "Truck accident",
+      "current_stage": 3,
+      "total_stages": 7,
+      "stage_label": "Stage 3 of 7: Records and bills",
+      "status_message": "We requested your records and bills from 2 providers and are waiting on both.",
+      "next_step": "Receive records from 2 providers",
+      "eta": "about 2 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to records and bills."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. We requested your records and bills from 2 providers and are waiting on both. We expect the next step in about 2 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, you will get a short check-in every 2 to 3 weeks.",
+      "greeting": "Riley, here is the current status of your case."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Jamie P.",
+          "case_type": "Product liability claim",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Drew R.",
+          "case_type": "Medical malpractice",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Avery B.",
+          "case_type": "Truck accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Alex L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Jordan D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Drew R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Truck accident",
+          "auto_reply": "Thank you for contacting Pfau Cochran Vertetis Amala (PCVA Law). We received your message and a member of our team will call you on the next business day. If this is an emergency, call 911.",
+          "intake_summary": "New truck accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "RJB7sGZjQUit",
+    "logo_path": "/demo/law/logos/pcva-law.png",
+    "theme": {
+      "primary": "#14192A",
+      "secondary": "#111748",
+      "accent": "#E2A91C",
+      "headingFont": "Cinzel",
+      "bodyFont": "Open Sans",
+      "buttonShape": "rounded",
+      "header": "dark",
+      "feel": "serious",
+      "voice": "formal",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "florin-roebig",
+    "firm_name": "Florin Roebig",
+    "city": "Palm Harbor",
+    "state": "FL",
+    "website": "https://florinroebig.com/",
+    "logo_url": "https://florinroebig.com/wp-content/uploads/2020/09/mobile-logo.png",
+    "logo_light_on_transparent": false,
+    "brand_color": "#0E2A47",
+    "practice_focus": "Car, truck and motorcycle accidents, wrongful death, medical malpractice, nursing home abuse",
+    "demo_url": "https://nahltech.com/demo/law/florin-roebig/OjmP7jJJFOch",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Florin Roebig. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Jamie M.",
+      "case_type": "Car accident",
+      "current_stage": 4,
+      "total_stages": 7,
+      "stage_label": "Stage 4 of 7: Demand",
+      "status_message": "Your records are complete. We are preparing the demand to the insurance company.",
+      "next_step": "Send the demand to the insurer",
+      "eta": "about 1 to 2 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to demand."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. Your records are complete. We are preparing the demand to the insurance company. We expect the next step in about 1 to 2 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, you will get a short check-in every 2 to 3 weeks.",
+      "greeting": "Hello Jamie. Here is where your case stands."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Drew P.",
+          "case_type": "Truck accident",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Avery R.",
+          "case_type": "Nursing home neglect",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Alex B.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Jordan L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Sam D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Avery R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Car accident",
+          "auto_reply": "Thanks for contacting Florin Roebig. We received your message and a member of our team will call you shortly. If this is urgent, please call our office.",
+          "intake_summary": "New car accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "OjmP7jJJFOch",
+    "logo_path": "/demo/law/logos/florin-roebig.png",
+    "theme": {
+      "primary": "#0E2A47",
+      "secondary": "#32373C",
+      "accent": "#0E2A47",
+      "headingFont": "Source Sans 3",
+      "bodyFont": "Source Sans 3",
+      "buttonShape": "rounded",
+      "header": "light",
+      "feel": "serious",
+      "voice": "plain",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "hardison-and-cochran",
+    "firm_name": "Hardison & Cochran",
+    "city": "Raleigh",
+    "state": "NC",
+    "website": "https://www.lawyernc.com/",
+    "logo_url": "https://cdn-hhemf.nitrocdn.com/oZffcnJxIcTgDydOUrUKSHtLEergjxMI/assets/images/optimized/rev-0e10d78/www.lawyernc.com/wp-content/uploads/2025/06/hardison-logo-2025.png",
+    "logo_light_on_transparent": false,
+    "brand_color": "#0E2A47",
+    "practice_focus": "Car, truck and motorcycle accidents, wrongful death, premises liability, workers' comp",
+    "demo_url": "https://nahltech.com/demo/law/hardison-and-cochran/6B1M8dSefaPo",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Hardison & Cochran. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Drew M.",
+      "case_type": "Car accident",
+      "current_stage": 2,
+      "total_stages": 7,
+      "stage_label": "Stage 2 of 7: Treatment",
+      "status_message": "Your case is in treatment. Nothing is needed from you right now.",
+      "next_step": "Finish or stabilize treatment",
+      "eta": "about 4 to 6 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to treatment."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. Your case is in treatment. Nothing is needed from you right now. We expect the next step in about 4 to 6 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, you will get a short check-in every 2 to 3 weeks.",
+      "greeting": "Hello Drew. Here is where your case stands."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Avery P.",
+          "case_type": "Motorcycle accident",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Alex R.",
+          "case_type": "Workers' compensation",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Jordan B.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Sam L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Taylor D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Alex R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Car accident",
+          "auto_reply": "Thanks for contacting Hardison & Cochran. We received your message and a member of our team will call you shortly. If this is urgent, please call our office.",
+          "intake_summary": "New car accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "6B1M8dSefaPo",
+    "logo_path": "/demo/law/logos/hardison-and-cochran.png",
+    "theme": {
+      "primary": "#AD172B",
+      "secondary": "#161616",
+      "accent": "#AD172B",
+      "headingFont": "Oswald",
+      "bodyFont": "PT Serif",
+      "buttonShape": "square",
+      "header": "light",
+      "feel": "serious",
+      "voice": "plain",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "peter-davis-associates",
+    "firm_name": "Peter N. Davis & Associates",
+    "city": "Paterson",
+    "state": "NJ",
+    "website": "https://peterdavislaw.com/",
+    "logo_url": "https://peterdavislaw.com/wp-content/uploads/logo.png",
+    "logo_light_on_transparent": false,
+    "brand_color": "#3E7CB1",
+    "practice_focus": "Car, truck, motorcycle and pedestrian accidents, slip and fall, workers' comp",
+    "demo_url": "https://nahltech.com/demo/law/peter-davis-associates/ys7sLSix9tg5",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Peter N. Davis & Associates. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Avery M.",
+      "case_type": "Pedestrian accident",
+      "current_stage": 5,
+      "total_stages": 7,
+      "stage_label": "Stage 5 of 7: Negotiation",
+      "status_message": "We sent your demand and are waiting for the insurer's response.",
+      "next_step": "Receive the insurer's response",
+      "eta": "about 2 to 3 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to negotiation."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. We sent your demand and are waiting for the insurer's response. We expect the next step in about 2 to 3 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, we will send you a short check-in every 2 to 3 weeks so you are not left guessing.",
+      "greeting": "Hi Avery. Here is where your case stands today."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Alex P.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Jordan R.",
+          "case_type": "Slip and fall",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Sam B.",
+          "case_type": "Pedestrian accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Taylor L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Casey D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Jordan R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Pedestrian accident",
+          "auto_reply": "Thanks for writing Peter N. Davis & Associates. We got your message and someone from our office will call you shortly. If this is urgent, please call us.",
+          "intake_summary": "New pedestrian accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "ys7sLSix9tg5",
+    "logo_path": "/demo/law/logos/peter-davis-associates.png",
+    "theme": {
+      "primary": "#3E7CB1",
+      "secondary": "#332927",
+      "accent": "#1A7EFB",
+      "headingFont": "Libre Caslon Text",
+      "bodyFont": "Source Sans 3",
+      "buttonShape": "rounded",
+      "header": "light",
+      "feel": "friendly",
+      "voice": "warm",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "feller-and-wendt",
+    "firm_name": "Feller & Wendt",
+    "city": "Layton",
+    "state": "UT",
+    "website": "https://www.fellerwendt.com/",
+    "logo_url": "https://www.fellerwendt.com/wp-content/uploads/2024/05/FW-LOGO™-FINAL_FW-logo-horizontal-5.svg",
+    "logo_light_on_transparent": false,
+    "brand_color": "#0E2A47",
+    "practice_focus": "Car, truck and motorcycle accidents, wrongful death, premises liability",
+    "demo_url": "https://nahltech.com/demo/law/feller-and-wendt/zmcx4Br8uWxY",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Feller & Wendt. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Alex M.",
+      "case_type": "Car accident",
+      "current_stage": 3,
+      "total_stages": 7,
+      "stage_label": "Stage 3 of 7: Records and bills",
+      "status_message": "We requested your records and bills from 2 providers and are waiting on both.",
+      "next_step": "Receive records from 2 providers",
+      "eta": "about 2 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to records and bills."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. We requested your records and bills from 2 providers and are waiting on both. We expect the next step in about 2 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, we will send you a short check-in every 2 to 3 weeks so you are not left guessing.",
+      "greeting": "Hi Alex. Here is where your case stands today."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Jordan P.",
+          "case_type": "Truck accident",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Sam R.",
+          "case_type": "Motorcycle accident",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Taylor B.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Casey L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Morgan D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Sam R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Car accident",
+          "auto_reply": "Thanks for writing Feller & Wendt. We got your message and someone from our office will call you shortly. If this is urgent, please call us.",
+          "intake_summary": "New car accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "zmcx4Br8uWxY",
+    "logo_path": "/demo/law/logos/feller-and-wendt.svg",
+    "theme": {
+      "primary": "#D14124",
+      "secondary": "#112337",
+      "accent": "#D14124",
+      "headingFont": "Libre Baskerville",
+      "bodyFont": "Lato",
+      "buttonShape": "rounded",
+      "header": "light",
+      "feel": "friendly",
+      "voice": "warm",
+      "extractNote": null
+    }
+  },
+  {
+    "slug": "pomponio-injury-law",
+    "firm_name": "Pomponio Injury Law",
+    "city": "Las Vegas",
+    "state": "NV",
+    "website": "https://pomponiolaw.com/",
+    "logo_url": "https://pomponiolaw.com/wp-content/uploads/2025/07/cropped-cropped-cropped-cropped-pomponio-injury-law-white-logo1.webp",
+    "logo_light_on_transparent": true,
+    "brand_color": "#1E73BE",
+    "practice_focus": "Car, truck and motorcycle accidents, slip and fall, pedestrian and bicycle accidents",
+    "demo_url": "https://nahltech.com/demo/law/pomponio-injury-law/bzHIn0G47qY2",
+    "is_sample_data": true,
+    "sample_notice": "Sample demo for Pomponio Injury Law. The names, cases and messages on this page are fictional.",
+    "client_view": {
+      "sample_client_name": "Jordan M.",
+      "case_type": "Car accident",
+      "current_stage": 4,
+      "total_stages": 7,
+      "stage_label": "Stage 4 of 7: Demand",
+      "status_message": "Your records are complete. We are preparing the demand to the insurance company.",
+      "next_step": "Send the demand to the insurer",
+      "eta": "about 1 to 2 weeks",
+      "stages": [
+        {
+          "number": 1,
+          "name": "Intake and sign-up",
+          "plain": "You hired the firm and signed the paperwork."
+        },
+        {
+          "number": 2,
+          "name": "Treatment",
+          "plain": "You are getting medical care. The firm waits until treatment is finished or stable."
+        },
+        {
+          "number": 3,
+          "name": "Records and bills",
+          "plain": "The firm requests your medical records and bills from each provider."
+        },
+        {
+          "number": 4,
+          "name": "Demand",
+          "plain": "The firm sends the insurance company a letter asking for a settlement."
+        },
+        {
+          "number": 5,
+          "name": "Negotiation",
+          "plain": "The firm and the insurer go back and forth on the amount."
+        },
+        {
+          "number": 6,
+          "name": "Settlement",
+          "plain": "An agreement is reached and the settlement papers are signed."
+        },
+        {
+          "number": 7,
+          "name": "Disbursement",
+          "plain": "The settlement is paid out, bills and fees are settled, and you receive your share."
+        }
+      ],
+      "messages": [
+        {
+          "date": "Dec 1",
+          "from": "firm",
+          "text": "Your case moved to demand."
+        },
+        {
+          "date": "Dec 14",
+          "from": "client",
+          "text": "Hi, any news on my case?"
+        },
+        {
+          "date": "Dec 15",
+          "from": "firm",
+          "text": "No news yet. Your records are complete. We are preparing the demand to the insurance company. We expect the next step in about 1 to 2 weeks."
+        }
+      ],
+      "auto_checkin_note": "If nothing changes, we will send you a short check-in every 2 to 3 weeks so you are not left guessing.",
+      "greeting": "Hi Jordan. Here is where your case stands today."
+    },
+    "firm_view": {
+      "approval_queue": [
+        {
+          "client": "Sam P.",
+          "case_type": "Pedestrian accident",
+          "stage_label": "Stage 4 of 7: Demand",
+          "draft": "Your case moved to the demand stage. We are preparing the letter to the insurance company.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Taylor R.",
+          "case_type": "Motorcycle accident",
+          "stage_label": "Stage 5 of 7: Negotiation",
+          "draft": "No news yet. We are waiting for the insurer's response to your demand. We expect an update in about 2 weeks.",
+          "status": "Waiting for staff approval"
+        },
+        {
+          "client": "Casey B.",
+          "case_type": "Car accident",
+          "stage_label": "Stage 2 of 7: Treatment",
+          "draft": "Checking in. Your case is still in treatment. Let us know if anything has changed with your care.",
+          "status": "Waiting for staff approval"
+        }
+      ],
+      "quiet_clients": [
+        {
+          "client": "Morgan L.",
+          "stage": "Treatment",
+          "days_since_contact": 23,
+          "last_contact": "Dec 5"
+        },
+        {
+          "client": "Riley D.",
+          "stage": "Records and bills",
+          "days_since_contact": 18,
+          "last_contact": "Dec 10"
+        },
+        {
+          "client": "Taylor R.",
+          "stage": "Negotiation",
+          "days_since_contact": 16,
+          "last_contact": "Dec 12"
+        }
+      ],
+      "quiet_clients_rule": "Clients not contacted in 14+ days",
+      "new_inquiries": [
+        {
+          "name": "Riley C.",
+          "received": "Today, 9:42 PM",
+          "case_type": "Car accident",
+          "auto_reply": "Thanks for writing Pomponio Injury Law. We got your message and someone from our office will call you shortly. If this is urgent, please call us.",
+          "intake_summary": "New car accident inquiry. Caller asked for a return call. Ready for intake."
+        }
+      ],
+      "stats": {
+        "updates_sent_this_week": 18,
+        "avg_reply_minutes": 1,
+        "waiting_approval": 3,
+        "quiet_clients": 3
+      }
+    },
+    "access_token": "bzHIn0G47qY2",
+    "logo_path": "/demo/law/logos/pomponio-injury-law.webp",
+    "theme": {
+      "primary": "#1E73BE",
+      "secondary": "#313131",
+      "accent": "#1E73BE",
+      "headingFont": "Bebas Neue",
+      "bodyFont": "Rubik",
+      "buttonShape": "rounded",
+      "header": "dark",
+      "feel": "bold",
+      "voice": "warm",
+      "extractNote": null
+    }
+  }
+]
