@@ -60,6 +60,7 @@ describe("middleware routing", () => {
       "/demo",
       "/demo/test-demo-xyz",
       "/demo/test-demo-xyz/",
+      "/demo/law/flint-cooper/4k99reb93hxH",
     ]) {
       const response = middleware(request(path));
       expect(response.headers.get("x-middleware-rewrite"), path).toBeNull();

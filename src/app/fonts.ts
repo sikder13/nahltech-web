@@ -1,8 +1,8 @@
 import { Fraunces, Inter } from "next/font/google";
 
 /**
- * The two brand faces, declared once for both root layouts: the site shell
- * in `[locale]/layout.tsx` and the prospect dashboards in `m/layout.tsx`.
+ * The two brand faces, declared once for every root layout: the site shell
+ * in `[locale]/layout.tsx`, the prospect dashboards, and the law-firm demos.
  *
  * Inter is the brand typeface. Self-hosted at build time by next/font — the
  * files are served from our own origin, so the page makes no request to a

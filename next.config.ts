@@ -68,15 +68,21 @@ const nextConfig: NextConfig = {
   },
 
   /**
-   * /demo/* is served by a separate deployment. These are the default
-   * (afterFiles) rewrites: nothing in this app lives under /demo, so every
-   * request there falls through to the forward. With DEMO_ORIGIN unset there
-   * is no rule at all and /demo is an ordinary 404.
+   * /demo/* is served by a separate deployment, except /demo/law/*, which
+   * this app serves itself. These stay afterFiles rewrites, as before, but
+   * the source skips the law-demo prefix so those pages are not forwarded.
+   * With DEMO_ORIGIN unset there is no rule at all and unmatched /demo
+   * paths are an ordinary 404.
    */
   async rewrites() {
     const origin = demoOrigin();
     if (!origin) return [];
-    return [{ source: "/demo/:path*", destination: `${origin}/demo/:path*` }];
+    return [
+      {
+        source: "/demo/:path((?!law(?:/|$)).*)",
+        destination: `${origin}/demo/:path*`,
+      },
+    ];
   },
 
   /**

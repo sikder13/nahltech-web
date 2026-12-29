@@ -30,10 +30,15 @@ describe("/demo forwarding", () => {
     const config = await loadConfig();
     expect(await config.rewrites?.()).toEqual([
       {
-        source: "/demo/:path*",
+        source: "/demo/:path((?!law(?:/|$)).*)",
         destination: "https://demo-origin.example/demo/:path*",
       },
     ]);
+    expect(await config.rewrites?.()).not.toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({ source: "/demo/:path*" }),
+      ]),
+    );
   });
 
   it.each([
@@ -97,6 +102,10 @@ describe("/demo stays out of sight", () => {
           /\.(tsx?|mdx?|json)$/.test(name) &&
           !/\.test\.tsx?$/.test(name) &&
           !file.includes(path.join("api", "demo-visit")) &&
+          !file.includes(path.join("app", "demo", "law")) &&
+          !file.includes(path.join("components", "law-demo")) &&
+          !file.includes(path.join("lib", "law-demo")) &&
+          !file.includes(path.join("content", "law-demo")) &&
           /["'(]\/demo(\/|["')#?])/.test(readFileSync(file, "utf8"))
         ) {
           offenders.push(file);

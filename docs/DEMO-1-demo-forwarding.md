@@ -11,6 +11,9 @@ generic things, a forwarding rule and a visit endpoint.
 is not written anywhere in the repository. If it is unset, or is not an https origin,
 there is no rule and `/demo` is an ordinary 404.
 
+`/demo/law/*` is served by this app, not by that forward. The rewrite source skips
+that prefix, and every other `/demo` path still goes to `DEMO_ORIGIN`.
+
 Requests for pages pass through the middleware, which skips the locale rewrite for
 `/demo` and applies the usual security headers. Requests for files with an extension
 bypass the middleware and go straight to the rewrite.
